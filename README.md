@@ -1,0 +1,1 @@
+Bu projede her bir veri yapısını kendi çabamla nasıl çalışmış olduğunu ve verimliliklerini deneysel ve test sonuçlarına göre öğrenip birbiriyle kıyaslamış oldum.BST nin neden çok verimli olmadığını ancak AVL' nin kendini duruma göre döndürmesinin kritik önemini ve arama ve ekleme sürelerine ne kadar etki ettiğini karmaşıklık analizlerini ölçünce kavramış oldum.
